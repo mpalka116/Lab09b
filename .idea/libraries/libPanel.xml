@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="libPanel">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Lab09b/lib/libPanel.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
